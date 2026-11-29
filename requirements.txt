@@ -1,0 +1,8 @@
+numpy==2.4.6
+scipy==1.18.1
+pandas==3.0.3
+statsmodels==0.15.0
+matplotlib==3.11.1
+gensim==4.4.0
+zemberek-python==0.2.3
+ipykernel

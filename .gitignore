@@ -1,0 +1,5 @@
+/static_embeddings
+__pycache__/
+.ipynb_checkpoints/
+/verb_pairs.ipynb
+/data/verb_synonyms.tsv
